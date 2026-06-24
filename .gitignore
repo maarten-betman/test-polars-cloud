@@ -1,0 +1,17 @@
+# secrets & state
+terraform.tfvars
+*.tfstate
+*.tfstate.*
+.terraform/
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+data/
+# generated benchmark output (keep the dir via .gitkeep, ignore the artifacts)
+benchmark/results/*.parquet
+benchmark/results/*.png
+benchmark/results/*.csv
+benchmark/results/*.md

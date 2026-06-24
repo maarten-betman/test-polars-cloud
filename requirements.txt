@@ -1,0 +1,22 @@
+# Pinned for reproducibility. Bump deliberately, not by accident.
+# Core benchmark harness + local engines (DuckDB, Polars).
+duckdb==1.5.4
+polars==1.42.0
+pyarrow==24.0.0
+
+# Data generation upload to ADLS Gen2 (gen_data.py --upload).
+azure-identity==1.19.0
+azure-storage-file-datalake==12.17.0
+
+# Reporting / comparison plots (compare.py).
+matplotlib==3.9.2
+
+# --- Optional, install as needed -------------------------------------------------
+# Polars Cloud distributed engine client (run_polars_cloud.py). BETA — pin once you
+# confirm a working version against https://cloud.pola.rs. Uncomment to install:
+# polars-cloud==<pin-me>
+#
+# TPC-H data generation: gen_data.py uses DuckDB's built-in `tpch` extension (no extra
+# dependency). If that extension is unavailable in your environment, the standalone
+# generator `tpchgen-cli` produces identical Parquet:
+# tpchgen-cli==1.1.2
